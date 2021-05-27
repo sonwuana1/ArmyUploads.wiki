@@ -6,7 +6,7 @@ ArmyUploads is a [Flickr](https://www.flickr.com/) clone, that allows users to v
 
 List of features needed for the minimum viable product, MVP
 
-## Database Schema
+## [Database Schema](https://github.com/sonwuana1/ArmyUploads/wiki/Database-Schema)
 
 Schema of the PostgresQL database
 
